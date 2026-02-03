@@ -1,6 +1,7 @@
 using FlappyComet.Core.Data;
 using FlappyComet.Core.Interfaces;
 using UnityEngine;
+using VContainer;
 
 namespace FlappyComet.Gameplay.Obstacles
 {
@@ -20,6 +21,7 @@ namespace FlappyComet.Gameplay.Obstacles
         private float _currentSpawnInterval;
         private bool _isSpawning;
 
+        [Inject]
         public void Construct(IGameStateService gameStateService, IScoreService scoreService, GameConfig config)
         {
             _gameStateService = gameStateService;

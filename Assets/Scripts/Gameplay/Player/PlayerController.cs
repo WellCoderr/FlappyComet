@@ -1,6 +1,7 @@
 using FlappyComet.Core.Data;
 using FlappyComet.Core.Interfaces;
 using UnityEngine;
+using VContainer;
 
 namespace FlappyComet.Gameplay.Player
 {
@@ -23,6 +24,7 @@ namespace FlappyComet.Gameplay.Player
         private Vector3 _startPosition;
         private Quaternion _startRotation;
 
+        [Inject]
         public void Construct(IInputService inputService, IGameStateService gameStateService, GameConfig config)
         {
             _inputService = inputService;

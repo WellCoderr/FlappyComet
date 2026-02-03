@@ -2,6 +2,7 @@ using FlappyComet.Core.Data;
 using FlappyComet.Core.Interfaces;
 using TMPro;
 using UnityEngine;
+using VContainer;
 
 namespace FlappyComet.UI
 {
@@ -15,6 +16,7 @@ namespace FlappyComet.UI
 
         private bool _isSubscribed;
 
+        [Inject]
         public void Construct(IScoreService scoreService, IGameStateService gameStateService)
         {
             _scoreService = scoreService;

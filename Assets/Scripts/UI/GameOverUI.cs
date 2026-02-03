@@ -3,6 +3,7 @@ using FlappyComet.Core.Interfaces;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using VContainer;
 
 namespace FlappyComet.UI
 {
@@ -23,6 +24,7 @@ namespace FlappyComet.UI
         private bool _canRestart;
         private bool _isSubscribed;
 
+        [Inject]
         public void Construct(IGameStateService gameStateService, IScoreService scoreService, GameConfig config)
         {
             _gameStateService = gameStateService;
