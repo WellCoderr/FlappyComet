@@ -1,26 +1,15 @@
 # FlappyComet
 
-2D аркадная игра (клон Flappy Bird) на Unity 6, созданная по референсу [Flappy Comet](https://grapemoon.itch.io/flappy-comet).
+2D аркадная игра на Unity 6, созданная по референсу [Flappy Comet](https://grapemoon.itch.io/flappy-comet).
 
 ## Играть
 
-**WebGL версия:** [ссылка на itch.io] *(будет добавлена после деплоя)*
+**WebGL версия:** [FlappyComet на itch.io](https://wellcoderr.itch.io/flappycomet)
 
-## Технологии
-
-- Unity 6000.3.6f1
-- Universal Render Pipeline (URP) 2D
-- New Input System
-- WebGL build
 
 ## Сборка проекта
 
-```bash
-# WebGL build
-/Applications/Unity/Hub/Editor/6000.3.6f1/Unity.app/Contents/MacOS/Unity -batchmode -nographics -projectPath . -buildTarget WebGL -executeMethod BuildScript.BuildWebGL -quit
-```
-
-Или через Unity Editor: **Build → WebGL Build**
+Unity Editor: **Build → WebGL Build**
 
 ---
 
@@ -169,35 +158,3 @@
 **Альтернативы:** RenderDoc (бесплатный) для GPU профилирования
 
 ---
-
-## Рекомендуемый порядок внедрения
-
-1. **VContainer** — основа архитектуры (КТ2)
-2. **UniTask** — замена корутин
-3. **Unity Test Framework** — покрытие тестами
-4. **CI/CD** — автоматизация сборок
-5. **Addressables** — при росте количества ассетов
-6. **Аналитика** — перед публичным релизом
-7. **Локализация** — при выходе на международный рынок
-
----
-
-## Структура проекта
-
-```
-Assets/Scripts/
-├── Bootstrap/          # Composition Root (DI)
-├── Core/
-│   ├── Interfaces/     # Контракты сервисов
-│   ├── Services/       # Реализации сервисов
-│   └── Data/           # ScriptableObjects, enums
-├── Gameplay/
-│   ├── Player/         # Управление игроком
-│   ├── Obstacles/      # Препятствия и пулинг
-│   └── Environment/    # Фон, камера
-└── UI/                 # UI компоненты
-```
-
-## Лицензия
-
-MIT
